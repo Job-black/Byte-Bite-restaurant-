@@ -1,0 +1,346 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'poppin',serif;
+    box-sizing: border-box;
+}
+
+body{
+    color: white;
+}
+.navbar{
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    filter: blur(-91px);
+    opacity: 0.9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: black;
+}
+
+.navlink{
+    display: flex;
+    gap: 30px;
+    padding-right: 30px;
+  
+}
+
+ul li{
+    list-style: none;
+      
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    
+   
+}
+
+ul li a:hover{
+    color: goldenrod;
+   
+}
+
+ul li:hover{
+ border-bottom: 1px solid goldenrod;
+}
+.logo{
+    padding-bottom: 15px;
+}
+
+span{
+    font-size: 25px;
+    padding:6px;
+    color: goldenrod;
+}
+
+.dot1{
+    font-size: 40px;
+}
+
+/* desktop styles remain the same as before */
+
+.menu-icon {
+    display: none; 
+    cursor: pointer;
+    font-size: 30px;
+}
+
+/* Base styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: #1b1b1b;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+/* Hide the actual checkbox */
+#menu-toggle {
+  display: none;
+}
+/* Style the icon */
+.hamburger {
+    display: none;
+}
+
+label{
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    
+.hamburger {
+    display: inline-block;
+  font-size: 25px;
+  cursor: pointer;
+  padding: 10px;
+}
+/* Style the menu (hidden by default) */
+.navlink{
+  display: none;
+  flex-direction: column;
+  background-color: #333;
+  width: 200px;
+}
+
+.navlink a {
+  color: white;
+  padding: 15px;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+/* ⚡ The Logic: When checkbox is checked, show the menu */
+#menu-toggle:checked ~ .navlink {
+    position: absolute;
+  display: flex;
+  right: 0;
+  height: 280px;
+  top: 75px;
+  text-align: center;
+  border-radius: 12px;
+  padding-top: 10px;
+}
+}
+
+
+.hero-container{
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('/images/hero1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-bottom: 90px;
+}
+
+.hero-overlay{
+    margin: auto;
+    text-align: center;
+    align-content: center;
+    padding-top: 300px;
+    line-height: 1.6;
+}
+
+
+.hero-overlay button{
+    padding:7px;
+    margin-top: 10px;
+    background-color: transparent;
+    border: 1px solid goldenrod;
+    border-radius: 10px;
+
+}
+
+.hero-overlay button a{
+    text-decoration: none;
+    color: goldenrod;
+    font-size: 17px;
+}
+
+.hero-overlay button:hover{
+    background-color: rgb(0, 0, 0);
+}
+
+.about-text h1{
+    font-size: 18px;
+    color:goldenrod;
+    width: 100%;
+    text-align: center;
+    padding:25px 0px;
+}
+.about-content{
+    display: flex;
+    flex-wrap: wrap-reverse;
+    padding: 30px;
+   
+
+   
+}
+
+.about-content .about-image{
+    border-radius: 10px;
+    flex: 1;
+}
+
+.about-content .about-text{
+   flex: 2;
+}
+
+.about-image img{
+    display: flex;
+    justify-content: space-around;
+    max-width:600px;
+     height:300px ;
+     object-fit: cover;
+     border-radius:18px ;
+     overflow: hidden;
+}
+
+.about-text{
+    text-align: center;
+    color: black;
+}
+.about-text h2{
+    color: black;
+}
+
+.about-text p{
+    color: #717171;
+}
+
+
+.about-text button{
+    padding: 10px;
+    width: 140px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    background-color: transparent;
+    border: 1px solid goldenrod;
+    border-radius: 12px;
+    
+}
+
+.about-text button a{
+    text-decoration: none;
+    color: goldenrod;
+    font-size: 18px;
+}
+
+.about-text button:hover{
+    background-color: black;
+   
+}
+
+.about-text a:hover{
+    width: 100%;
+    height: 100%;
+    color: goldenrod;
+}
+
+
+
+
+.food-card {
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.food-card:hover {
+    transform: translateY(-5px); /* Lift effect */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.food-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Ensures image fits nicely */
+}
+
+.food-details {
+    padding: 15px;
+}
+
+.food-title {
+    color: #1b1b1b;
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.food-description {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 5px 0 15px 0;
+}
+
+.price-order {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-weight: bold;
+    color: #27ae60;
+    font-size: 1.2rem;
+}
+
+.order-btn {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.food-display{
+    display: flex;
+    padding-left: 25px;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-around;
+}
+
+.recom-card h1{
+  color: goldenrod;
+  width: 100%;
+  text-align: center;
+  padding: 40px 0px;
+}
+
+.map{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+     border-radius: 20px;
+}
+
+.contacts{
+    background-color: #333;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 90px;
+}
+
+.cont-details{
+    line-height: 1.9;
+}
