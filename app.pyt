@@ -3,7 +3,7 @@ import shutil
 
 # --- CONFIGURATION ---
 # Replace this with the folder you want to organize
-target_folder = "D:\"
+target_folder = "D:\DOWNLOADS"
 # ---------------------
 
 # Dictionary to map extensions to folder names

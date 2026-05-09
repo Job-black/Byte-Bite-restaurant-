@@ -3,6 +3,7 @@
     margin: 0;
     font-family: 'poppin',serif;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body{
@@ -194,6 +195,7 @@ label{
 .about-content .about-image{
     border-radius: 10px;
     flex: 1;
+    
 }
 
 .about-content .about-text{
@@ -201,6 +203,7 @@ label{
 }
 
 .about-image img{
+    text-align: center;
     display: flex;
     justify-content: space-around;
     max-width:600px;
@@ -220,6 +223,42 @@ label{
 
 .about-text p{
     color: #717171;
+}
+
+
+@media (max-width:768px) {
+    .about-image img{
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    max-width:600px;
+     height:200px ;
+     object-fit: cover;
+     border-radius:18px ;
+     
+}
+}
+
+@media (max-width:468px) {
+
+    body{
+        overflow: hidden;
+    }
+    .about-image img{
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    max-width:600px;
+     height:165px ;
+     object-fit: cover;
+     border-radius:18px ;
+     
+}
+
+footer h3 span{
+    font-size: 20px;
+   
+}
 }
 
 
@@ -335,7 +374,7 @@ label{
 }
 
 .contacts{
-    background-color: #333;
+    background-color: #000000;
     color: rgb(255, 255, 255);
     text-align: center;
     margin-top: 90px;
@@ -343,4 +382,148 @@ label{
 
 .cont-details{
     line-height: 1.9;
+}
+
+.recom-card{
+    background-color: #0a0909;
+    padding-bottom: 40px;
+}
+
+.why{
+    box-shadow: 4px 4px 6px black;
+    background-color: rgb(232, 236, 235);
+    text-align: center;
+    gap: 30px;
+    padding: 50px 10px;
+    width: 100%;
+    color: black;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    margin-top: 60px;
+    margin-bottom: 80px;
+    
+}
+
+.why-sect{
+    display: flex;
+    flex-direction: column;
+}
+
+.why-sect h1{
+    padding-top: 50px;
+   text-align: center;
+    width: 100%;
+}
+
+.why-content img{
+    text-align: center;
+    width: 100px;
+    height: 100px;
+    
+}
+
+.food-gallery{
+    text-align: center;
+    background-color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.gal-menu{
+   display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    padding: 40px 20px;
+    gap: 40px;
+}
+
+.gal-img img{
+    width: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.food-gallery h1{
+    width: 100%;
+    text-align: center;
+    padding: 40px 0px;
+}
+
+.shake-button {
+  padding: 15px 30px;
+  background-color:transparent;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  /* Apply animation: name, duration, timing, iteration count */
+  animation: shake 0.5s infinite; 
+}
+
+/* Define the shake movement */
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  25% { transform: translate(-3px, 0px) rotate(1deg); }
+  50% { transform: translate(3px, 2px) rotate(0deg); }
+  75% { transform: translate(-1px, 2px) rotate(-1deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+.cta{
+    width: 100%;
+    text-align: center;
+    padding: 80px 0px;
+}
+
+.cta h1{
+    margin-bottom: 40px;
+}
+
+.cta button a{
+    text-decoration: none;
+    font-size: 20px;
+    color: goldenrod;
+}
+
+.cta button{
+    border: 1px solid goldenrod;
+}
+
+.cta button:hover{
+    background-color: black;
+}
+
+.footer{
+    gap: 60px;
+    text-align: center;
+    background-color: #000000;
+    padding: 30px 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+}
+
+.linker{
+    width: 100%;
+}
+
+.logo-f{
+    text-align: center;
+}
+
+footer{
+    background-color: #000000;
+}
+
+
+footer h3{
+   width: 100%;
+   margin: 0px 30px;
+   padding: 30px 0px;
+   text-align: center;
+   border-top:1px solid #e67e22;
+   font-size: 1rem;
+
+}
+
+footer h3 span{
+    font-size: 1.2rem;
 }
